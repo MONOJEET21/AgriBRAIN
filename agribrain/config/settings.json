@@ -1,0 +1,22 @@
+{
+    "arduino": {
+        "default_port": "COM3",
+        "baud_rate": 9600,
+        "timeout": 1
+    },
+    "weather": {
+        "api_key": "b71d92ccf29230fa6cc7aa0e783d35e3",
+        "default_city": "Delhi",
+        "update_interval": 600
+    },
+    "twilio": {
+        "account_sid": "",
+        "auth_token": "",
+        "phone_number": ""
+    },
+    "dashboard": {
+        "update_interval": 0.1,
+        "max_data_points": 100,
+        "port": 8501
+    }
+}
